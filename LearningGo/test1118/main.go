@@ -5,7 +5,6 @@ import (
 )
 
 func main() {
-	msg := "12Hello, Go!"
+	msg := "12Hessllo, Go!"
 	fmt.Println(msg)
 }
- 
